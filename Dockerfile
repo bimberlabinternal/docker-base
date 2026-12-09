@@ -1,5 +1,5 @@
-FROM rocker/rstudio:4.5.3
-ENV R_BIOC_VERSION=3.22
+FROM rocker/rstudio:4.6
+ENV R_BIOC_VERSION=3.24
 
 ARG GH_PAT='NOT_SET'
 
